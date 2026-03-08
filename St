@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Website</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+header{
+    background:#222;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    background:#444;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+.hero{
+    padding:80px;
+    text-align:center;
+    background:linear-gradient(to right,#4facfe,#00f2fe);
+    color:white;
+}
+
+.section{
+    padding:40px;
+    text-align:center;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    margin:20px;
+    display:inline-block;
+    width:250px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>Welcome to My Website</h1>
+<p>This is my first website</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Services</a>
+<a href="#">Contact</a>
+</nav>
+
+<div class="hero">
+<h2>Hello, I'm Shreyash</h2>
+<p>I am learning programming and web development.</p>
+</div>
+
+<div class="section">
+<h2>My Services</h2>
+
+<div class="card">
+<h3>Web Design</h3>
+<p>I create simple and beautiful websites.</p>
+</div>
+
+<div class="card">
+<h3>Learning Java</h3>
+<p>I am currently learning Java programming.</p>
+</div>
+
+<div class="card">
+<h3>Student</h3>
+<p>Preparing for SSC CHSL and learning skills.</p>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 My Website</p>
+</footer>
+
+</body>
+</html>
